@@ -1,0 +1,144 @@
+/*    Premium Maroon Theme Variables */
+:root {
+  --maroon: #800000;       /* Primary maroon color */
+  --maroon-dark: #5e0000;  /* Darker maroon for hover states */
+  --gold: #c9a227;         /* Accent gold for highlights */
+  --cream: #f8f1e7;        /* Soft cream background */
+}
+
+/* Global Background */
+body {
+  background-color: var(--cream); /* Elegant cream background for premium feel */
+  color: #222;                    /* Dark text for readability */
+}
+
+/*Navbar Styling*/
+.navbar-maroon {
+  background-color: var(--maroon); /* Premium maroon navbar */
+}
+.navbar-maroon .navbar-brand,
+.navbar-maroon .nav-link,
+.navbar-maroon .navbar-toggler {
+  color: #fff !important;          /* White text for contrast */
+}
+.navbar-maroon .nav-link:hover {
+  color: var(--gold) !important;   /* Gold hover effect for luxury touch */
+}
+
+/*  Brand Text */
+.brand-text {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--maroon);            /* Strong maroon branding */
+}
+
+/* Buttons */
+.btn-maroon {
+  background-color: var(--maroon);
+  color: white;
+  border: none;
+  transition: 0.3s ease;           /* Smooth hover transition */
+}
+.btn-maroon:hover {
+  background-color: var(--maroon-dark); /* Darker maroon on hover */
+  color: var(--gold);                   /* Gold text on hover for premium feel */
+}
+
+.btn-outline-maroon {
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
+  background: transparent;
+  transition: 0.3s ease;
+}
+.btn-outline-maroon:hover {
+  background-color: var(--maroon);
+  color: #fff;
+  box-shadow: 0 0 8px rgba(128, 0, 0, 0.4); /* Glow effect */
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: #000;
+  border: none;
+  transition: 0.3s ease;
+}
+.btn-gold:hover {
+  background-color: #b28f1f; /* Slightly darker gold */
+  color: #fff;              /* White text for contrast */
+}
+
+/* Tables & Badges */
+.table-maroon {
+  background-color: var(--maroon);
+  color: #fff;
+}
+.badge.bg-gold {
+  background-color: var(--gold);
+  color: #000;
+}
+
+/* Premium Cards */
+.premium-card {
+  border: 2px solid var(--maroon);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(128, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+.premium-card:hover {
+  transform: scale(1.02); /* Slight zoom on hover */
+  box-shadow: 0 6px 16px rgba(128, 0, 0, 0.25); /* Stronger shadow */
+}
+
+/* Alerts*/
+.premium-alert {
+  border-left: 6px solid var(--gold);
+  background-color: #9E4244;
+  color: #FFFFFF;              
+  font-weight: 600;
+  padding: 10px;
+}
+/* Footer */
+.footer-maroon {
+  background-color: var(--maroon);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.footer-maroon a {
+  color: var(--gold);              /* Gold links in footer */
+}
+.footer-maroon a:hover {
+  color: #fff;                     /* White on hover */
+}
+
+/* Hero Banner */
+.hero-banner {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid var(--maroon);
+}
+.hero-banner img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  display: block;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,0.55), rgba(0,0,0,0.25));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff; /* White text overlay */
+}
+.small-img {
+  max-height: 500px;
+  object-fit: contain;
+}
+.small-imgmen {
+  max-height: 300px;
+  object-fit: contain;
+}
